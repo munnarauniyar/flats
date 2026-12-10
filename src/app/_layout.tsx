@@ -1,18 +1,38 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
-import { useColorScheme } from 'react-native';
+import { Text, TextInput, TouchableOpacity, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
-import { AnimatedSplashOverlay } from '@/components/animated-icon';
-import AppTabs from '@/components/app-tabs';
-
-SplashScreen.preventAutoHideAsync();
-
-export default function TabLayout() {
-  const colorScheme = useColorScheme();
+export default function RootLayout() {
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <AnimatedSplashOverlay />
-      <AppTabs />
-    </ThemeProvider>
+    <SafeAreaView style={{ flex: 1, backgroundColor: "#fff" }}>
+      <View style={{ padding: 16 }}>
+        <Text>Welcome to the App</Text>
+        <TextInput
+          placeholder="Search City..."
+          placeholderTextColor="#999"
+          style={{
+            borderWidth: 1,
+            borderColor: "#ccc",
+            borderRadius: 8,
+            padding: 10,
+            marginTop: 16,
+          }}
+        />
+
+        <TouchableOpacity>
+          <Text
+          onPress={()=>alert("Searching...")}
+          style={{
+            backgroundColor: "#007AFF",
+            color: "#fff",
+            padding: 10,
+            borderRadius: 8,
+            alignItems: "center",
+            textAlign: "center",
+            marginTop: 16,
+          }}
+          >Search</Text>
+        </TouchableOpacity>
+      </View>
+    </SafeAreaView>
   );
 }
