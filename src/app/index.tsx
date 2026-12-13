@@ -1,7 +1,15 @@
+import { useAuth } from "@clerk/expo";
 import { Redirect } from "expo-router";
 
 export default function Index() {
-  return <Redirect href="/home" />;
+
+  const { isSignedIn, isLoaded} = useAuth();
+
+  if(!isLoaded) return null;
+
+  if(isSignedIn) return <Redirect href="/home" />;
+
+  return <Redirect href="/sign-up" />;
 }
 
 
