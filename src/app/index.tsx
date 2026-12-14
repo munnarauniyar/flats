@@ -9,7 +9,7 @@ export default function Index() {
 
   if(isSignedIn) return <Redirect href="/home" />;
 
-  return <Redirect href="/sign-up" />;
+  return <Redirect href="/sign-in" />;
 }
 
 

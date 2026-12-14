@@ -4,7 +4,7 @@
     "slug": "flats",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/kribb.png",
+    "icon": "./assets/images/flats.png",
     "scheme": "flats",
     "userInterfaceStyle": "automatic",
     "ios": {
@@ -21,7 +21,7 @@
     },
     "web": {
       "output": "server",
-      "favicon": "./assets/images/kribb.png"
+      "favicon": "./assets/images/flats.png"
     },
     "plugins": [
       "expo-router",
@@ -29,7 +29,7 @@
         "expo-splash-screen",
         {
           "backgroundColor": "#208AEF",
-          "image": "./assets/images/kribb.png",
+          "image": "./assets/images/flats.png",
           "imageWidth": 76
         }
       ],
